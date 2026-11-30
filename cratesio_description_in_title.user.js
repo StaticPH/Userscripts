@@ -6,7 +6,7 @@
 // @include        /^https?:\/\/(www\.)?crates\.io\/crates\/[^/]+?\/versions(\/|\?page=[0-9]+)?$/
 // @include        /^https?:\/\/(www\.)?crates\.io\/crates\/[^/]+?\/(reverse_)?dependencies(\/|\?page=[0-9]+)?$/
 // @include        /^https?:\/\/(www\.)?crates\.io\/crates\/[^/]+?\/[0-9.]+\/dependencies(\/|\?page=[0-9]+)?$/
-// @version        1.2.0
+// @version        1.2.1
 // @createdAt      3/16/2021
 // @author         StaticPH
 // @description    Replace the unhelpful part of the tab title on a crate.io crate's page with the short description of the crate, if one is provided. Indicates subpage when not on the Readme. Convenient for bookmarking and tab-saving extensions, as crate's pages on crates.io don't have particularly informative titles by default.
@@ -34,8 +34,8 @@
 			The last component of the URL path is composed entirely of numbers and period characters ('.'), which will only occur on the Readme (default) subpage for an old version of a crate.
 		*/
 		setTimeout(function wait(){
-			const crateDesc = document.querySelector('div[class*="_description"]');
-			const crateName = document.querySelector('div[class*="_header"] h1') || (crateDesc !== null ? crateDesc.previousElementSibling.firstElementChild : null);
+			const crateDesc = document.querySelector('div[class*="description"]');
+			const crateName = document.querySelector('main div[class*="header"] h1 > span') || (crateDesc !== null ? crateDesc.previousElementSibling.firstElementChild : null);
 
 			if (crateName && crateDesc){
 				document.title=`${crateName.textContent}${versionString} — ${crateDesc.textContent.trim()}`;
@@ -51,9 +51,9 @@
 		let versionString = /^[0-9.]+$/.test(secondLastSegment) ? '/' + secondLastSegment : '';
 
 		setTimeout(function wait(){
-			const crateDesc = document.querySelector('div[class*="_description"]');
-			const crateName = document.querySelector('div[class*="_header"] h1') || (crateDesc !== null ? crateDesc.previousElementSibling.firstElementChild : null);
-			const crateSubpage = document.querySelector('a[class*="_active_"]');
+			const crateDesc = document.querySelector('div[class*="description"]');
+			const crateName = document.querySelector('main div[class*="header"] h1 > span') || (crateDesc !== null ? crateDesc.previousElementSibling.firstElementChild : null);
+			const crateSubpage = document.querySelector('a[class*="active"]');
 
 			if (crateName && crateDesc && crateSubpage){
 				document.title=`${crateName.textContent}${versionString}/${crateSubpage.textContent.replace(/[0-9]/g, '').trim()} — ${crateDesc.textContent.trim()}`;

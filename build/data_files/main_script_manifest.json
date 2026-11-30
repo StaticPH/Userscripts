@@ -172,9 +172,9 @@
 			"license": "MIT",
 			"autoUpdates": true,
 			"created": "Mar 16, 2021",
-			"updated": "Mar 23, 2025",
+			"updated": "Nov 30, 2026",
 			"desc": "Replace the unhelpful part of the tab title on a crate.io crate's page with the short description of the crate, if one is provided.<br>\nConvenient for bookmarking and tab-saving extensions, as pages are typically stored according to their titles.",
-			"version": "1.2.0"
+			"version": "1.2.1"
 		},
 		{
 			"name": "Centered Gmail Toast Notifications",

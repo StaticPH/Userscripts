@@ -45,7 +45,7 @@ To add a script:
 | [GitLab Description In Title](#GDIT) | [install][raw-GDIT] | N/A | :heavy_check_mark: | MIT | May 22, 2021 | Aug  3, 2021 |
 | [Prettier Lib.rs Preformatted Code](#PLPC) | [install][raw-PLPC] | N/A | :heavy_check_mark: | MIT | Jul  5, 2020 | Mar 30, 2021 |
 | [Lib.rs Description In Title](#LDIT) | [install][raw-LDIT] | N/A | :heavy_check_mark: | MIT | Apr 28, 2021 | May 11, 2021 |
-| [Crates.io Description In Title](#CDIT) | [install][raw-CDIT] | N/A | :heavy_check_mark: | MIT | Mar 16, 2021 | Mar 23, 2025 |
+| [Crates.io Description In Title](#CDIT) | [install][raw-CDIT] | N/A | :heavy_check_mark: | MIT | Mar 16, 2021 | Nov 30, 2026 |
 | [Centered Gmail Toast Notifications](#CGTN) | [install][raw-CGTN] | N/A | :heavy_check_mark: | MIT | Jun 19, 2020 | Apr  5, 2021 |
 | [Google Meet Ignore Hardware Disabled](#GMIHD) | [install][raw-GMIHD] | N/A | :heavy_check_mark: | MIT | Mar  3, 2023 | Mar  3, 2023 |
 | [Wider Google Form Fields](#WGFF) | [install][raw-WGFF] | N/A | :heavy_check_mark: | MIT | Sep 30, 2021 | Aug 19, 2022 |
